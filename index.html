@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="./pic/2.jpg" type="image/png">
+        <title>Magdi Salih | Full Stack Developer Portfolio</title>
+        <meta name="description"
+            content="Magdi Salih - Full Stack Developer & UI/UX Designer from Rwanda. Currently studying at Alight Coding School in Mahama. Creating beautiful, functional websites and applications.">
+        <meta name="keywords"
+            content="Magdi Salih, Full Stack Developer, UI/UX Designer, Rwanda, Alight Coding School, Web Development, Portfolio">
+        <meta name="author" content="Magdi Salih">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+    <!-- Notification System -->
+    <div class="notification" id="notification">
+        <div class="notification-header">
+            <div class="notification-title">
+                <i class="fas fa-check-circle"></i>
+                <span id="notificationTitle">Success!</span>
+            </div>
+            <button class="notification-close" id="notificationClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="notification-message" id="notificationMessage">
+            Your action was successful.
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Magdi Salih - Home">
+                <i class="fas fa-code"></i>
+                <span>Magdi Salih</span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-social social-links" style="margin-left:1rem;">
+                <a href="https://github.com/up0code" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/magdi-salih-813b99371/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <button class="menu-btn" id="menuToggle" aria-label="Toggle mobile menu" aria-expanded="false"
+                aria-controls="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu - FIXED -->
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <ul class="mobile-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-auth">
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Home Section -->
+        <section id="home">
+            <div class="hero-content">
+                <h1>Hello, I'm Magdi Salih</h1>
+                <p class="subtitle">Full Stack Developer & UI/UX Designer</p>
+                <p>I create beautiful, functional websites and applications. Passionate about clean code, user
+                    experience, and modern design. Currently honing my skills at Alight Coding School in Mahama, Rwanda.
+                </p>
+                <div style="margin-bottom: 1rem;">
+                    <p style="font-weight: 600; margin-bottom: 0.5rem;">Primary Tech Stack:</p>
+                    <div class="skills-grid" style="max-width: 350px;">
+                        <div class="skill-tag" style="background: #61DAFB; color: #282C34; font-weight: 700;">React
+                        </div>
+                        <div class="skill-tag" style="background: #68A063; color: white; font-weight: 700;">Node.js
+                        </div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">MongoDB</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-eye"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Get In Touch
+                    </a>
+                    <a href="Magdi_Salih_CV.pdf" class="btn btn-accent" id="downloadCV" download="Magdi_Salih_CV.pdf">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-briefcase"></i> Hire Me
+                    </a>
+                </div>
+                <div class="stats-grid" style="margin-top: 2rem; grid-template-columns: repeat(4, 1fr);">
+                    <div class="stat-card" style="padding: 1rem;">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card" style="padding: 1rem;">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Satisfaction</div>
+                    </div>
+                    <div class="stat-card" style="padding: 1rem;">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card" style="padding: 1rem;">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./pic/beaume.jpg" alt="Magdi Salih - Full Stack Developer from Rwanda" width="500"
+                    height="500">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./pic/3.jpg" alt="About Magdi Salih - Full Stack Developer" width="500" height="500">
+                </div>
+                <div class="about-text">
+                    <h3>Full Stack Developer</h3>
+                    <p><strong>Name:</strong> Magdi</p>
+                    <h4>Career Objective</h4>
+                    <p>An ambitious and disciplined individual
+                        with experience in security and electrical
+                        technician work, along with administrative and
+                        volunteer experience. Seeking to work in a professional
+                        environment that allows me to develop my skills, contribute
+                        my best in terms of experience and commitment, and positively
+                        contribute to the success of the institution.</p>
+                    Hi! I’m Magdi Salih, an aspiring web developer based in Rwanda and
+                    currently studying at Alight Coding School in Mahama.
+                    I’m passionate about building responsive,
+                    user-friendly websites and applications that provide meaningful and engaging user experiences.
+
+                    My background includes experience in security work,
+                    electrical technician tasks, and administrative and volunteer roles,
+                    which has helped me develop strong discipline, problem-solving skills,
+                    and a solid work ethic. I bring these qualities into my work as a developer,
+                    where I enjoy turning ideas into clean, functional,
+                    and visually appealing digital solutions.
+
+                    I believe in clean code, user-centered design, and continuous learning.
+                    I’m always eager to improve my skills, collaborate with others,
+                    and take on new challenges.
+                    My goal is to create digital products that solve real-world problems and positively impact people’s
+                    lives.
+                    <h4>Personal Brand</h4>
+                    <p>I believe in clean code, user-centered design,
+                        and continuous learning.
+                        My goal is to create digital solutions that make a positive impact on people's lives</p>
+
+                    <h4>My Skills</h4>
+                    <div class="skills-grid">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">React</div>
+                        <div class="skill-tag">Node.js</div>
+                        <div class="skill-tag">UI/UX</div>
+                        <div class="skill-tag">Git</div>
+                        <div class="skill-tag">Responsive</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education & Certifications</h2>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>Alight Coding School</h3>
+                        <p class="subtitle">Full Stack Web Development</p>
+                        <p>Intensive coding bootcamp focusing on modern web technologies, software engineering
+                            principles, and practical project development.</p>
+                        <div class="skills-grid" style="margin-top: 1rem;">
+                            <div class="skill-tag">HTML/CSS</div>
+                            <div class="skill-tag">JavaScript</div>
+                            <div class="skill-tag">React</div>
+                            <div class="skill-tag">Node.js</div>
+                            <div class="skill-tag">MongoDB</div>
+                            <div class="skill-tag">Git</div>
+                            <div class="skill-tag">Figma UX Design Ux</div>
+                            <div class="skill-tag">Linux command line</div>
+                        </div>
+                    </div>
+                    <div class="education-year">2023 - Present</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>General Secondary School Certificate</h3>
+                        <p>Completed general secondary education khartoum.</p>
+                    </div>
+                    <div class="education-year">Year</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>English Language Certificate — Doha Institute</h3>
+                        <p>English language certification from Doha Institute khartoum.</p>
+                    </div>
+                    <div class="education-year">Year</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>General Electrical Technician Certificate</h3>
+                        <p>Vocational certificate in electrical installation and maintenance.</p>
+                    </div>
+                    <div class="education-year">Year</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>Courses & Certifications</h3>
+                        <ul>
+                            <li>Security Guard Certificate</li>
+                            <li>Facility Security Courses</li>
+                            <li>First Aid Certificate (Certified)</li>
+                            <li>Public Relations Course</li>
+                            <li>Firefighting Course</li>
+                            <li>Multiple AI certificates from various platforms</li>
+                            <li>Additional online courses in web development, design, and professional skills</li>
+                        </ul>
+                    </div>
+                    <div class="education-year">—</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-content">
+                        <h3>Google UX Design Certificate</h3>
+                        <p class="subtitle">Professional Certificate</p>
+                        <p>Comprehensive UX design training covering user research, wireframing, prototyping, and
+                            usability testing.</p>
+                        <div class="skills-grid" style="margin-top: 1rem;">
+                            <div class="skill-tag">Figma</div>
+                            <div class="skill-tag">User Research</div>
+                            <div class="skill-tag">Wireframing</div>
+                            <div class="skill-tag">Prototyping</div>
+                        </div>
+                    </div>
+                    <div class="education-year">2023</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Security Guard — World Food Programme (WFP) khartoum </div>
+                        <div class="experience-date">—</div>
+                    </div>
+                    <p>Securing buildings and facilities; monitoring and regulating entry and exit; adhering to safety
+                        and security procedures; professional interaction with staff and visitors.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">Security</span>
+                        <span class="experience-tag">Safety</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Electrical Technician — Concrete Company</div>
+                        <div class="experience-date">—</div>
+                    </div>
+                    <p>Performing general electrical works, maintenance and installation of wiring, adhering to safety
+                        standards, and working within a technical team on construction projects.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">Electrical</span>
+                        <span class="experience-tag">Maintenance</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Electrical Technician — Al-Injaz Company (Housing Projects)
+                        </div>
+                        <div class="experience-date">—</div>
+                    </div>
+                    <p>Worked on housing projects including Sittecit Housing Project and projects in Atbara city;
+                        executed electrical works for residential buildings.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">Housing Projects</span>
+                        <span class="experience-tag">Installation</span>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Freelance Web Developer</div>
+                        <div class="experience-date">2022 - Present</div>
+                    </div>
+                    <p>Developing custom websites and web applications for clients across various industries. Focus on
+                        responsive design and user experience.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">Web Development</span>
+                        <span class="experience-tag">UI/UX Design</span>
+                        <span class="experience-tag">Consulting</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Alight Coding School Projects</div>
+                        <div class="experience-date">2023 - Present</div>
+                    </div>
+                    <p>Collaborative projects and assignments as part of the coding bootcamp curriculum. Working on
+                        real-world applications and team projects.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">Team Projects</span>
+                        <span class="experience-tag">Agile Methodology</span>
+                        <span class="experience-tag">Code Reviews</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-company">Open Source Contributor</div>
+                        <div class="experience-date">2023 - Present</div>
+                    </div>
+                    <p>Contributing to various open source projects on GitHub. Improving documentation and fixing bugs
+                        in popular web development tools.</p>
+                    <div class="experience-tags">
+                        <span class="experience-tag">GitHub</span>
+                        <span class="experience-tag">Open Source</span>
+                        <span class="experience-tag">Community</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <h2>Testimonials</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                "Magdi delivered exceptional work on our website redesign. His attention to detail and
+                                understanding of user experience made a significant difference in our conversion rates."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="./pic/4.jpg" alt="Sarah Johnson - Client">
+                                <div class="testimonial-info">
+                                    <h4></h4>
+                                    <p>Marketing Director, TechCorp</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                "Working with Magdi was a pleasure. He's not only technically skilled but also a great
+                                communicator. He understood our requirements perfectly and delivered ahead of schedule."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="./pic/caduaue.jpg" alt="David Kim - Client">
+                                <div class="testimonial-info">
+                                    <h4>Cadeau</h4>
+                                    <p>Startup Founder</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                "As a teacher at Alight Coding School, I've watched Magdi grow into an excellent
+                                developer. His dedication to learning and problem-solving skills are truly impressive."
+                            </div>
+                            <div class="testimonial-author">
+                                <img src="./pic/meand2.jpg" alt="Teacher Tetcher - Mentor">
+                                <div class="testimonial-info">
+                                    <h4>Teacher Tetcher</h4>
+                                    <p>Instructor, Alight Coding School</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-nav">
+                        <div class="testimonial-dot active" data-slide="0"></div>
+                        <div class="testimonial-dot" data-slide="1"></div>
+                        <div class="testimonial-dot" data-slide="2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats">
+            <h2>By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">GitHub Commits</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section - Updated -->
+        <section id="skills">
+            <h2>My Skills & Expertise</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">HTML5</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">CSS3 & Sass</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">JavaScript</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon" style="background: #61DAFB; color: #282C34;">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name" style="font-weight: 700; color: #61DAFB;">React.js ⭐</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-icon" style="background: #68A063; color: white;">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name" style="font-weight: 700; color: #68A063;">Node.js ⭐</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">Express.js</div>
+                            <div class="skill-level">Intermediate <i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i
+                                    class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">MongoDB</div>
+                            <div class="skill-level">Intermediate <i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i
+                                    class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">REST API</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-paint-brush"></i> Design & Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">UI/UX Design</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">Figma</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">Git & GitHub</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-name">Responsive Design</div>
+                            <div class="skill-level">Advanced <i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Language Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> Language Skills</h3>
+                    <div class="language-item">
+                        <div class="skill-name">Arabic</div>
+                        <div class="language-level level-native">Native</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="skill-name">English</div>
+                        <div class="language-level level-fluent">Good / Very Good</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="skill-name">Kinyarwanda</div>
+                        <div class="language-level level-beginner">Beginner</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="skill-name">French</div>
+                        <div class="language-level level-intermediate">Beginner</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="skill-name">Swahili</div>
+                        <div class="language-level level-intermediate">Beginner</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-user-tie"></i> Professional & Personal Skills</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <div class="skill-name">Public speaking & effective communication</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <div class="skill-name">First aid & emergency handling</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <div class="skill-name">Teamwork, leadership & responsibility</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <div class="skill-name">Fast learner, patience & discipline</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <div class="skill-name">Initiative & self-development</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section - Updated with pricing -->
+        <section id="services">
+            <h2>My Services & Pricing</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Custom website development using modern technologies and best practices.</p>
+                    <div class="service-price">$15+ <span>/ project</span></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> SEO Optimization</li>
+                        <li><i class="fas fa-check"></i> Performance Tuning</li>
+                        <li><i class="fas fa-check"></i> 3 Months Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered design solutions that are both beautiful and functional.</p>
+                    <div class="service-price">$10+ <span>/ project</span></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> User Research</li>
+                        <li><i class="fas fa-check"></i> Wireframing</li>
+                        <li><i class="fas fa-check"></i> Prototyping</li>
+                        <li><i class="fas fa-check"></i> Design System</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive Design</h3>
+                    <p>Websites that work perfectly on all devices and screen sizes.</p>
+                    <div class="service-price">$20+ <span>/ project</span></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Mobile-First Approach</li>
+                        <li><i class="fas fa-check"></i> Cross-Browser Testing</li>
+                        <li><i class="fas fa-check"></i> Performance Optimization</li>
+                        <li><i class="fas fa-check"></i> Accessibility Audit</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Web Optimization</h3>
+                    <p>Performance optimization and SEO for better ranking and speed.</p>
+                    <div class="service-price">$1+ <span>/ project</span></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> SEO Audit</li>
+                        <li><i class="fas fa-check"></i> Speed Optimization</li>
+                        <li><i class="fas fa-check"></i> Security Enhancements</li>
+                        <li><i class="fas fa-check"></i> Analytics Setup</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section - Updated with links -->
+        <section id="portfolio">
+            <h2>My Portfolio</h2>
+            <div class="portfolio-grid">
+                <!-- Card 1 -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="E-commerce Website Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>E-commerce Website</h3>
+                        <p>Full-featured online store with cart, payment integration and admin dashboard. Role: Lead
+                            developer — implemented product catalog, cart logic and Stripe payments. Result: faster
+                            checkout and increased conversions.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">React</span>
+                            <span class="portfolio-tag">Node.js</span>
+                            <span class="portfolio-tag">MongoDB</span>
+                            <span class="portfolio-tag">Stripe</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/ecommerce" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://ecommerce-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Analytics Dashboard Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time data visualization platform with live-updating charts and filters. Role: Frontend &
+                            data integration — built charts and websocket pipeline. Result: stakeholders gained faster
+                            insights.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">React</span>
+                            <span class="portfolio-tag">D3.js</span>
+                            <span class="portfolio-tag">Express</span>
+                            <span class="portfolio-tag">Chart.js</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/dashboard" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://dashboard-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Fitness App Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>Fitness App</h3>
+                        <p>Mobile application for workout tracking with offline support and GPS integration. Role:
+                            Mobile developer — implemented tracking and state sync. Result: improved session
+                            reliability.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">React Native</span>
+                            <span class="portfolio-tag">Firebase</span>
+                            <span class="portfolio-tag">Redux</span>
+                            <span class="portfolio-tag">GPS</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/fitness-app" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://apps.apple.com/fitness-app" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> App Store
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Task Manager Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>Task Manager</h3>
+                        <p>Productivity app with team collaboration features.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Vue.js</span>
+                            <span class="portfolio-tag">Node.js</span>
+                            <span class="portfolio-tag">Socket.io</span>
+                            <span class="portfolio-tag">MongoDB</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/task-manager" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://taskmanager-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 - React + Node.js Chat App -->
+                <div class="portfolio-card" style="border: 2px solid #61DAFB;">
+                    <img src="https://images.unsplash.com/photo-1577720643272-265bb2e9e8e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Real-time Chat Application by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>💬 Real-time Chat App</h3>
+                        <p>Full-stack chat application with real-time messaging, authentication, and file sharing. Built
+                            entire architecture using React frontend and Node.js backend with Socket.io.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag"
+                                style="background: #61DAFB; color: #282C34; font-weight: bold;">React</span>
+                            <span class="portfolio-tag"
+                                style="background: #68A063; color: white; font-weight: bold;">Node.js</span>
+                            <span class="portfolio-tag">Socket.io</span>
+                            <span class="portfolio-tag">MongoDB</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/react-chat-app" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://react-chat-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5b - React + Node.js CMS -->
+                <div class="portfolio-card" style="border: 2px solid #68A063;">
+                    <img src="https://images.unsplash.com/photo-1554224311-beee415c201a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Content Management System by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3> Headless CMS</h3>
+                        <p>Content Management System with React dashboard and Node.js REST API. Implemented CRUD
+                            operations, JWT authentication, and content versioning for independent client management.
+                        </p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag"
+                                style="background: #61DAFB; color: #282C34; font-weight: bold;">React</span>
+                            <span class="portfolio-tag"
+                                style="background: #68A063; color: white; font-weight: bold;">Node.js</span>
+                            <span class="portfolio-tag">Express</span>
+                            <span class="portfolio-tag">PostgreSQL</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/headless-cms" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://cms-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 - Social Media Platform -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Social Media Platform Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>Social Media Platform</h3>
+                        <p>Community platform with real-time messaging and media sharing.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">React</span>
+                            <span class="portfolio-tag">GraphQL</span>
+                            <span class="portfolio-tag">WebSocket</span>
+                            <span class="portfolio-tag">AWS</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/social-app" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://social-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="portfolio-card">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Travel Booking System Project by Magdi Salih" width="400" height="200">
+                    <div class="portfolio-content">
+                        <h3>Travel Booking System</h3>
+                        <p>Complete travel booking and management system with hotel, flight, and car rental options.</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Angular</span>
+                            <span class="portfolio-tag">NestJS</span>
+                            <span class="portfolio-tag">PostgreSQL</span>
+                            <span class="portfolio-tag">Redis</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="https://github.com/username/travel-booking" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="https://travel-demo.com" class="portfolio-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section - Updated with actual categories -->
+        <section id="blog">
+            <h2>My Blog & Tutorials</h2>
+            <div class="blog-grid">
+                <!-- Card 1 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Web Development Trends 2024" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">Web Development</span>
+                        <h3>Web Development Trends 2024</h3>
+                        <p>Discover the latest trends in web development that are shaping the future of digital
+                            experiences.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> March 15, 2024</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Advanced CSS Techniques" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">CSS</span>
+                        <h3>Advanced CSS Techniques</h3>
+                        <p>Learn about modern CSS features that will take your designs to the next level.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> March 10, 2024</span>
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="JavaScript Best Practices" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">JavaScript</span>
+                        <h3>JavaScript Best Practices</h3>
+                        <p>Essential tips and tricks for writing clean, efficient JavaScript code.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> March 5, 2024</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="React Development Guide" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">React</span>
+                        <h3>React Development Guide</h3>
+                        <p>Comprehensive guide to building modern applications with React.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Feb 28, 2024</span>
+                            <span><i class="far fa-clock"></i> 10 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="UI/UX Design Principles" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">UI/UX</span>
+                        <h3>UI/UX Design Principles</h3>
+                        <p>Fundamental principles for creating user-friendly and intuitive interfaces.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Feb 20, 2024</span>
+                            <span><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Mobile App Development" width="400" height="200">
+                    <div class="blog-content">
+                        <span class="blog-category">Mobile</span>
+                        <h3>Mobile App Development</h3>
+                        <p>Building cross-platform mobile applications with modern tools and frameworks.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Feb 15, 2024</span>
+                            <span><i class="far fa-clock"></i> 9 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section - Updated with better form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>up0code@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>0795877758</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Rwanda</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Monday - Friday: 9AM - 6PM</p>
+                            <p style="font-size: 0.8rem; margin-top: 0.2rem;">Response within 24 hours</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com/magdisalih" target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/magdisalih" target="_blank" rel="noopener noreferrer"
+                                aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://x.com/up0code" target="_blank" rel="noopener noreferrer"
+                                aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://instagram.com/magdi_i2026" target="_blank" rel="noopener noreferrer"
+                                aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Full Name *</label>
+                        <input type="text" id="contactName" placeholder="Your full name" required>
+                        <div class="error-message">Please enter your name</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" placeholder="your.email@example.com" required>
+                        <div class="error-message">Please enter a valid email address</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">Subject</label>
+                        <select id="contactSubject">
+                            <option value="">Select a subject</option>
+                            <option value="web-development">Web Development Project</option>
+                            <option value="ui-ux">UI/UX Design</option>
+                            <option value="consultation">Consultation</option>
+                            <option value="job-opportunity">Job Opportunity</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" placeholder="Tell me about your project or inquiry..."
+                            required></textarea>
+                        <div class="error-message">Please enter your message</div>
+                    </div>
+                    <button type="submit" class="form-btn" id="submitBtn">
+                        <span id="btnText">Send Message</span>
+                        <span id="btnLoading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    <div class="form-success" id="contactSuccessMessage">
+                        <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+                    </div>
+                    <div class="form-error" id="contactErrorMessage">
+                        <i class="fas fa-exclamation-circle"></i> Sorry, there was an error sending your message. Please
+                        try again.
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Magdi Salih. All rights reserved.</p>
+            <p>Alight Coding School Rwanda,</p>
+            <p>Special thanks to Teacher Tetcher</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="#sitemap">Sitemap</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">
+                <i class="fas fa-globe"></i> Made with magdi in Rwanda
+            </p>
+        </div>
+    </footer>
+    <script src="main.js" defer></script>
+</body>
+</html>

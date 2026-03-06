@@ -1,0 +1,53 @@
+MAGDI SALIH - FULL STACK DEVELOPER PORTFOLIO
+
+CONTACT INFORMATION:
+Email: magdi.salih@example.com
+Phone: +250 123 456 789
+Location: Mahama, Rwanda
+Portfolio: magdisalih.com
+
+PROFESSIONAL SUMMARY:
+Passionate Full Stack Developer with expertise in modern web technologies.
+Currently studying at Alight Coding School. Specialized in creating
+responsive, user-friendly websites and applications.
+
+EDUCATION:
+- Alight Coding School, Full Stack Web Development (2023-Present)
+- Google UX Design Certificate (2023)
+
+TECHNICAL SKILLS:
+Frontend: HTML5, CSS3, JavaScript, React.js
+Backend: Node.js, Express.js, MongoDB, REST API
+Design: UI/UX Design, Figma, Responsive Design
+Tools: Git, GitHub, VS Code
+
+LANGUAGES:
+- Kinyarwanda (Native)
+- English (Fluent)
+- French (Intermediate)
+- Swahili (Intermediate)
+
+EXPERIENCE:
+- Freelance Web Developer (2022-Present)
+- Alight Coding School Projects (2023-Present)
+- Open Source Contributor (2023-Present)
+
+PROJECTS:
+- E-commerce Website with React & Node.js
+- Analytics Dashboard with Real-time Data
+- Fitness Mobile App with React Native
+- Social Media Platform
+- Task Manager Application
+- Travel Booking System
+
+SERVICES:
+- Web Development ($500+)
+- UI/UX Design ($300+)
+- Responsive Design ($200+)
+- Web Optimization ($150+)
+
+AVAILABLE FOR:
+- Freelance Projects
+- Full-time Opportunities
+- Consultation
+- Collaboration
